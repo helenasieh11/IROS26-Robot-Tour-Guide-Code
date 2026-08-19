@@ -1,0 +1,4 @@
+float32 distance
+float32 angle_horizontal
+float32 angle_vertical
+float32 angle_total
