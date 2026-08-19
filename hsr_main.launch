@@ -1,0 +1,24 @@
+<launch>
+
+<!--
+IMPORTANT:
+Make sure realsense, aruco, and cognitive following video nodes are already running using these commands on the robot:
+roslaunch rs_camera_HSR.launch
+roslaunch rs_camera_only.launch
+-->
+
+<!-- Run waypoint navigation node -->
+ <node pkg="hsr_navigation_pkg" type="docking_test_node_v1.py" name="hsr_docking_node" output="screen" />
+ 
+ <!-- Run docking node -->
+ <node pkg="hsr_navigation_pkg" type="rob450_nav_lab_space.py" name="poster_navigation" output="screen" />
+
+ <!-- Run human tracking node -->
+ <node pkg="tour_tracking_pkg" type="human_pose.py" name="human_pose_tracking" output="screen" />
+ 
+ <!-- Run head cognitive following node -->
+ <!-- Need to run to start measuring: rostopic pub /robot_tour/head_prompt std_msgs/Bool "data: true" -->
+ <node pkg="tour_following_pkg" type="prompt_head_cognitive_following.py" name="head_cognitive_following" output="screen" />
+
+</launch>
+
