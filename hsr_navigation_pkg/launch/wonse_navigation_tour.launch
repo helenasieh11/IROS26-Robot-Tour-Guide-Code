@@ -1,0 +1,9 @@
+<launch>
+  <arg name="image" default="/hsrb/head_rgbd_sensor/rgb/image_raw"/>
+  <arg name="debug_image" default="true"/>
+  <arg name="out_image" default="/engagement_detector/out_image"/>
+
+
+    <node name="hsr_navigation_pkg" pkg="hsr_navigation_pkg" type="waypoint_navigation_node.py" output="screen"/>
+
+ </launch>
