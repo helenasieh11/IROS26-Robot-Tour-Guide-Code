@@ -2,7 +2,9 @@
 
 Autonomous museum tour guide system built on the **Toyota Human Support Robot (HSR)** 
 using ROS Noetic. The robot navigates a predefined tour route, tracks human attention 
-in real time, and measures behavioral engagement metrics throughout the interaction.
+in real time, and measures behavioral engagement metrics throughout the interaction. 
+
+[Demo Video](https://www.youtube.com/watch?v=EX94xZ72JVo)
 
 ## Publication
 **IROS 2026** — 
