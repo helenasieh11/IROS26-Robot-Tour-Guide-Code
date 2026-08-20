@@ -7,6 +7,7 @@ in real time, and measures behavioral engagement metrics throughout the interact
 ## Publication
 **IROS 2026** — 
 Annette Masterson, Wonse Jo, Helena C. Sieh, Lionel Robert, and Dawn Tilbury. "Mixed-Agent Museum Tour Guide Design Improves Gendered Learning Outcomes and Visitor Preferences," IEEE/RSJ International Conference on Intelligent Robots & Systems, Sept. 27 - Oct. 1, 2026, PITTSBURGH, PA, USA
+
 [Paper](https://arxiv.org/abs/2607.14468)*
 
 
